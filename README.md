@@ -2,6 +2,19 @@
 
 MyAlbum Public Helm Chart Repo
 
+# Values schema of common
+
+Don't edit `charts/common/values.schema.json` by hand: it is generated. The sources are
+`charts/common/values.schema.src.json` and `charts/common/schemas/*.json`. After changing them, run
+
+```sh
+python3 scripts/bundle-schema.py
+```
+
+and commit the result. Helm 3.22.2 / 4.3.3 and later refuse a `$ref` to another file or a URL in
+`values.schema.json`, so the script copies every schema into one file, under `definitions`. The release
+workflow runs it with `--check` and fails when the generated file is out of date.
+
 # Service test values.yaml
 
 ```yaml

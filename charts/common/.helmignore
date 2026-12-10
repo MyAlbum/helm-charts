@@ -31,3 +31,6 @@ schemas/
 # Test files
 test-chart/
 unittests/
+
+# Source of the bundled values.schema.json (scripts/bundle-schema.py)
+values.schema.src.json

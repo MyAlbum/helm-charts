@@ -17,6 +17,10 @@ jobs:
           git config user.name "$GITHUB_ACTOR"
           git config user.email "$GITHUB_ACTOR@users.noreply.github.com"
 
+      # values.schema.json is generated from values.schema.src.json and schemas/: a release must not ship a stale one
+      - name: Check bundled values schema
+        run: python3 scripts/bundle-schema.py --check
+
       - name: Run chart-releaser
         uses: helm/chart-releaser-action@v1.4.0
         env:
