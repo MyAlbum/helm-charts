@@ -5,6 +5,32 @@ entries:
       artifacthub.io/changes: |-
         - kind: changed
           description: |-
+            Upgraded the common library to v4.4.2
+          links:
+            - name: Upgrade notes
+              url: https://myalbum.github.io/helm-charts/docs/app-template/upgrade-instructions/
+            - name: Detailed release notes
+              url: https://github.com/myalbum/helm-charts/releases/tag/common-4.4.2
+    apiVersion: v2
+    created: "2026-12-10T15:03:09.512291995Z"
+    dependencies:
+    - name: common
+      repository: https://myalbum.github.io/helm-charts
+      version: 4.4.2
+    description: A common powered chart template. This can be useful for small projects
+      that don't have their own chart.
+    digest: 5832d4fc5388f3c2675bf76b90f95c6bfb39471f7237559898f4fec8891acfcf
+    kubeVersion: '>=1.28.0-0'
+    name: app-template
+    sources:
+    - https://github.com/MyAlbum/helm-charts
+    urls:
+    - https://github.com/MyAlbum/helm-charts/releases/download/app-template-4.4.2/app-template-4.4.2.tgz
+    version: 4.4.2
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: changed
+          description: |-
             Upgraded the common library to v4.4.1
           links:
             - name: Upgrade notes
@@ -332,4 +358,4 @@ entries:
     urls:
     - https://github.com/MyAlbum/helm-charts/releases/download/service-0.0.1/service-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-10T15:01:47.595733269Z"
+generated: "2026-12-10T15:03:09.512392724Z"
